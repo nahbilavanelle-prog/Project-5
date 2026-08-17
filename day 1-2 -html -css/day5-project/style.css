@@ -1,0 +1,133 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #222222;
+    background-color: #fafafa
+}
+
+header{
+    background-color: #1f3864;
+    color: #ffffff;
+    padding: 20px 40px;
+    display: flex;   
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+header nav a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+main{
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+section {
+    margin-bottom: 50px;
+}
+
+section h2 {
+    color: #1f3864;
+    margin-bottom: 15px;
+    border-bottom: 3px solid #bf9000;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+#projects {  
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.project-card {
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    padding: 20px;
+    flex: 1;
+    min-width: 220px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+#contact-form{
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+}
+#contact-form label {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+#contact-form input,
+#contact-form textarea {
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    font-family: inherit;
+    width: 100%;
+}
+
+#contact-form button{
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #bf9000;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#contact-form button:hover {
+    background-color: #a67c00;
+}
+
+.about-photo {
+    width: 500px;
+    height: 500px;
+    object-fit: cover;
+    display: block;
+    margin: 20px auto;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #1f3864;
+    color: #ffffff;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px
+    }
+
+    #projects {
+        flex-direction: column;
+    }
+}
